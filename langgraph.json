@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "C:/Users/JunaidKhan/Desktop/aai_project/main.py:graph"
+  },
+  "env": ".env"
+}
